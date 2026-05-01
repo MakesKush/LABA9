@@ -1,0 +1,114 @@
+{
+  "source_file": "guitar-sadness-free-movie-background-sound.wav",
+  "sample_rate_hz": 44100,
+  "channels_original": 2,
+  "analysis_signal": "mono_average",
+  "duration_s": 28.252,
+  "initial_silence_s": 1.816,
+  "noise_floor_rms_initial_silence": 0.0,
+  "original_rms": 0.055036671787440775,
+  "filtered_rms": 0.054805634590142684,
+  "residual_rms": 0.0133377085574153,
+  "residual_to_original_rms_ratio": 0.24234220791779293,
+  "high_band_reduction_percent_ge_8khz": 88.06358061887443,
+  "filter": {
+    "type": "ffmpeg_lowpass",
+    "cutoff_hz": 6000
+  },
+  "stft_visualization": {
+    "window": "hann",
+    "tool": "ffmpeg showspectrumpic"
+  },
+  "peak_energy_windows_top10": [
+    {
+      "rank": 1,
+      "time_start_s": 18.3,
+      "time_end_s": 18.4,
+      "time_center_s": 18.35,
+      "freq_start_hz": 150.0,
+      "freq_end_hz": 200.0,
+      "energy": 29387.026133603842
+    },
+    {
+      "rank": 2,
+      "time_start_s": 18.9,
+      "time_end_s": 19.0,
+      "time_center_s": 18.95,
+      "freq_start_hz": 150.0,
+      "freq_end_hz": 200.0,
+      "energy": 26280.14648172541
+    },
+    {
+      "rank": 3,
+      "time_start_s": 13.5,
+      "time_end_s": 13.6,
+      "time_center_s": 13.55,
+      "freq_start_hz": 150.0,
+      "freq_end_hz": 200.0,
+      "energy": 20862.365513199915
+    },
+    {
+      "rank": 4,
+      "time_start_s": 16.8,
+      "time_end_s": 16.9,
+      "time_center_s": 16.85,
+      "freq_start_hz": 150.0,
+      "freq_end_hz": 200.0,
+      "energy": 18913.73530094558
+    },
+    {
+      "rank": 5,
+      "time_start_s": 23.1,
+      "time_end_s": 23.2,
+      "time_center_s": 23.15,
+      "freq_start_hz": 200.0,
+      "freq_end_hz": 250.0,
+      "energy": 18467.922217767875
+    },
+    {
+      "rank": 6,
+      "time_start_s": 24.3,
+      "time_end_s": 24.4,
+      "time_center_s": 24.35,
+      "freq_start_hz": 200.0,
+      "freq_end_hz": 250.0,
+      "energy": 18424.391789046094
+    },
+    {
+      "rank": 7,
+      "time_start_s": 3.9,
+      "time_end_s": 4.0,
+      "time_center_s": 3.95,
+      "freq_start_hz": 200.0,
+      "freq_end_hz": 250.0,
+      "energy": 18076.859118956872
+    },
+    {
+      "rank": 8,
+      "time_start_s": 9.6,
+      "time_end_s": 9.7,
+      "time_center_s": 9.65,
+      "freq_start_hz": 150.0,
+      "freq_end_hz": 200.0,
+      "energy": 18032.421795304403
+    },
+    {
+      "rank": 9,
+      "time_start_s": 11.1,
+      "time_end_s": 11.2,
+      "time_center_s": 11.15,
+      "freq_start_hz": 150.0,
+      "freq_end_hz": 200.0,
+      "energy": 17667.52294505584
+    },
+    {
+      "rank": 10,
+      "time_start_s": 14.1,
+      "time_end_s": 14.2,
+      "time_center_s": 14.15,
+      "freq_start_hz": 150.0,
+      "freq_end_hz": 200.0,
+      "energy": 16310.117362055222
+    }
+  ]
+}
